@@ -17,9 +17,9 @@ Small, auditable tools for onchain research and experimentation: faucets, airdro
 | Airdrops | [airdrop-tracker](https://github.com/zhunai347890/airdrop-tracker) |
 | Bridges | [bridge-monitor](https://github.com/zhunai347890/bridge-monitor) |
 | DeFi | [defi-automation](https://github.com/zhunai347890/defi-automation) |
-| Flash loans | [flashloan-lab](https://github.com/zhunai347890/flashloan-lab) |
+| Flash loans | flashloan-lab (planned - scaffolding ready) |
 | Wallets | [wallet-toolkit](https://github.com/zhunai347890/wallet-toolkit) |
-| Gas | [gas-guardian](https://github.com/zhunai347890/gas-guardian) |
+| Gas | gas-guardian (planned - scaffolding ready) |
 | RPC | [rpc-healthcheck](https://github.com/zhunai347890/rpc-healthcheck) |
 
 ## Principles
