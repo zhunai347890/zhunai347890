@@ -5,16 +5,16 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg) ![Status](https://img.shields.io/badge/Status-active-green.svg)
 
 ## What I build
-Small, auditable tools for onchain research and experimentation: faucets, airdrop tracking, bridge monitoring, DeFi automation research, flash loan simulation, wallet analytics, gas and RPC utilities.
+Small, auditable tools for onchain research and infrastructure: RPC monitoring, gas analytics, wallet utilities, bridge status checks and DeFi strategy research. Testnet-first, dry-run by default.
 
 ## Repository map
 
 | Category | Repository |
 | --- | --- |
 | Index | [web3-toolkit](https://github.com/zhunai347890/web3-toolkit) |
-| Faucets | [faucet-claimer](https://github.com/zhunai347890/faucet-claimer) |
+| Testnet tooling | [faucet-claimer](https://github.com/zhunai347890/faucet-claimer) |
 | Interactions | [onchain-interactor](https://github.com/zhunai347890/onchain-interactor) |
-| Airdrops | [airdrop-tracker](https://github.com/zhunai347890/airdrop-tracker) |
+| Research | [airdrop-tracker](https://github.com/zhunai347890/airdrop-tracker) |
 | Bridges | [bridge-monitor](https://github.com/zhunai347890/bridge-monitor) |
 | DeFi | [defi-automation](https://github.com/zhunai347890/defi-automation) |
 | Flash loans | flashloan-lab (planned - scaffolding ready) |
