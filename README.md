@@ -28,6 +28,9 @@ Small, auditable tools for onchain research and infrastructure: RPC monitoring, 
 - **Readable over clever** — small modules, explicit limits, auditable code.
 - **Terms respected** — automation follows each provider's rules.
 
+## Support
+If these tools are useful to you, voluntary onchain contributions are welcome. Public receiving addresses and network notes are listed at [web3-toolkit/docs/SUPPORT.md](https://github.com/zhunai347890/web3-toolkit/blob/main/docs/SUPPORT.md). No signing, no approval, no custody — always verify the network before sending.
+
 ## Disclaimer
 > ⚠️ 仅限测试网、自有资金或获授权环境。绝不提交私钥、助记词或 API Key。
 > 不用于攻击、盗取、钓鱼、洗钱或规避监管。Software is provided as-is, without warranty.
